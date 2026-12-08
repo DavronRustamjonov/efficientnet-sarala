@@ -1,0 +1,79 @@
+{
+  "labels": [
+    "cardboard",
+    "glass",
+    "metal",
+    "paper",
+    "plastic",
+    "trash"
+  ],
+  "split": {
+    "train": 1769,
+    "validation": 379,
+    "test": 379
+  },
+  "accuracy": 0.8496042216358839,
+  "confusion_matrix": [
+    [
+      53,
+      1,
+      0,
+      3,
+      0,
+      3
+    ],
+    [
+      0,
+      64,
+      4,
+      0,
+      6,
+      1
+    ],
+    [
+      0,
+      0,
+      55,
+      2,
+      4,
+      1
+    ],
+    [
+      5,
+      1,
+      0,
+      79,
+      1,
+      3
+    ],
+    [
+      0,
+      11,
+      2,
+      1,
+      57,
+      1
+    ],
+    [
+      0,
+      0,
+      1,
+      1,
+      5,
+      14
+    ]
+  ],
+  "confident_predictions": 351,
+  "confident_correct": 305,
+  "model_sha256": "16bc1c4fa541cef382b37f204458882862468638c7ccae7f8cb6b249e4788394",
+  "head_sha256": "eda4b7c499127e6a384c9f5dcc45cc4cef27a1b66df69a2b3143c3b22672e718",
+  "demo_source": "dataset-resized/plastic/plastic96.jpg",
+  "demo_probabilities": [
+    1.668061572731916e-06,
+    1.5692117126712776e-05,
+    4.4139151842773826e-07,
+    3.9227537825657356e-08,
+    0.9999807312604538,
+    1.427941790555223e-06
+  ]
+}
